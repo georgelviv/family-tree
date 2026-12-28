@@ -18,6 +18,12 @@ With `npm run dev`, every edit is written straight to `data/family.json`.
 The built site has no server: it includes a copy of that file, which anyone who can open
 the site can read, and keeps further edits in the browser only.
 
+## Deployment
+
+Every push to `main` is built by GitHub Actions and published to
+https://georgelviv.github.io/family-tree/ with the made-up example family.
+Never publish a `dist` folder built on your own computer: it contains your `data/family.json`.
+
 ## License
 
 The code is available under the [MIT License](LICENSE).
