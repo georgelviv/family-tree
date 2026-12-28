@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+
+# Family data is private: only the made-up example is shared
+data/*
+!data/family.example.json
+family*.json
+!family.example.json
+family-tree*.png

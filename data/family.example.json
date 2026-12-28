@@ -1,0 +1,15 @@
+{
+  "start": "child-1",
+  "people": [
+    { "id": "gf-1", "first": "Петро", "last": "Приклад", "sex": "M", "birth": "1930", "deceased": true, "death": "2001", "parents": [] },
+    { "id": "gm-1", "first": "Олена", "last": "Приклад", "sex": "F", "birth": "1932", "parents": [] },
+    { "id": "gf-2", "first": "Василь", "last": "Зразок", "sex": "M", "birth": "1935", "parents": [] },
+    { "id": "gm-2", "first": "Софія", "last": "Зразок", "sex": "F", "deceased": true, "parents": [] },
+    { "id": "father", "first": "Андрій", "last": "Приклад", "sex": "M", "birth": "1960-03-04", "parents": ["gf-1", "gm-1"] },
+    { "id": "mother", "first": "Ірина", "last": "Приклад", "sex": "F", "birth": "1962-07-08", "parents": ["gf-2", "gm-2"] },
+    { "id": "uncle", "first": "Тарас", "last": "Зразок", "sex": "M", "birth": "1965", "parents": ["gf-2", "gm-2"] },
+    { "id": "child-1", "first": "Максим", "last": "Приклад", "sex": "M", "birth": "1990-01-02", "birthPlace": "Київ", "parents": ["father", "mother"] },
+    { "id": "child-2", "first": "Дарина", "last": "Приклад", "sex": "F", "birth": "1993-05-06", "parents": ["father", "mother"] }
+  ],
+  "couples": [["gf-1", "gm-1"], ["gf-2", "gm-2"], ["father", "mother"]]
+}
